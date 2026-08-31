@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.DS_Store
+
+# Runtime snapshots and reports (keep the committed example files)
+data/*.json
+!data/.gitkeep
+results/*.csv
+results/*.png
+!results/example_technology_demand.png

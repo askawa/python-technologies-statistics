@@ -1,0 +1,63 @@
+{
+  "captured_at": "2026-08-31T12:00:00+03:00",
+  "source": "sample data for documentation",
+  "experience": "1-3",
+  "vacancies": [
+    {
+      "title": "Middle Python Developer",
+      "company": "Example One",
+      "url": "https://example.com/1",
+      "experience": "1-3",
+      "description": "Python, Django, DRF, PostgreSQL, Docker, Git and Linux."
+    },
+    {
+      "title": "Python Backend Engineer",
+      "company": "Example Two",
+      "url": "https://example.com/2",
+      "experience": "1-3",
+      "description": "FastAPI, SQL, PostgreSQL, Redis, Docker, AWS and pytest."
+    },
+    {
+      "title": "Python Software Engineer",
+      "company": "Example Three",
+      "url": "https://example.com/3",
+      "experience": "1-3",
+      "description": "Flask, MongoDB, Celery, RabbitMQ, Git and REST API."
+    },
+    {
+      "title": "Middle Python Engineer",
+      "company": "Example Four",
+      "url": "https://example.com/4",
+      "experience": "1-3",
+      "description": "Django, SQL, Docker, Kubernetes, Azure and Linux."
+    },
+    {
+      "title": "Full Stack Python Developer",
+      "company": "Example Five",
+      "url": "https://example.com/5",
+      "experience": "1-3",
+      "description": "Python, React, FastAPI, PostgreSQL, AWS and Terraform."
+    },
+    {
+      "title": "Data Engineer",
+      "company": "Example Six",
+      "url": "https://example.com/6",
+      "experience": "1-3",
+      "description": "Python, Pandas, NumPy, Airflow, Kafka, GCP and Docker."
+    },
+    {
+      "title": "Python API Developer",
+      "company": "Example Seven",
+      "url": "https://example.com/7",
+      "experience": "1-3",
+      "description": "Django REST Framework, REST API, Redis, Celery and Git."
+    },
+    {
+      "title": "Python Developer",
+      "company": "Example Eight",
+      "url": "https://example.com/8",
+      "experience": "1-3",
+      "description": "Flask, MySQL, Docker, Linux and AWS."
+    }
+  ]
+}
